@@ -1,12 +1,20 @@
+<div align="center">
+
 # Text-Guided Video Segment Search
 
 **M2 research project** · Video retrieval · Temporal grounding
+
+</div>
 
 > **Problem.** Given a video and a natural-language query, find the time interval where the described action happens.
 >
 > **Approach.** Explore two ways to build toward that task. One notebook ranks CLIP embeddings with FAISS. The other passes a fixed-length video prefix to a language model that generates a timestamp answer. Both notebooks record prototype runs.
 
+<div align="center">
+
 [Experiments](#two-prototypes) · [Saved results](#what-the-notebooks-show) · [Run the notebooks](#run-the-notebooks)
+
+</div>
 
 ## Two prototypes
 
